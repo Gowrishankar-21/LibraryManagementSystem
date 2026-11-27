@@ -145,7 +145,6 @@ public class WebApp {
         h.append("<label class=check><input type=checkbox id=show> Show password</label>")
          .append("<button class=primary type=submit>").append(title).append("</button></form><p>")
          .append(reg ? "Already have an account? <a href=/login>Log in</a>" : "New here? <a href=/register>Create an account</a>")
-         .append(reg ? "" : "<br><small>Demo: S101 / demo1234</small>")
          .append("</p><script>").append(AUTH_JS).append("</script></main></body></html>");
         return h.toString();
     }
